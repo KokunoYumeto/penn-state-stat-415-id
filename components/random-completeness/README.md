@@ -45,7 +45,7 @@ pada makna matematis atau byte otoritas. Edisi lengkap dapat dibaca di:
 
 - https://kokunoyumeto.github.io/mathematical-statistics-id/random/point/Sufficient.html
 - https://github.com/KokunoYumeto/mathematical-statistics-id/releases/tag/v2026.08.24.29
-- https://doi.org/10.5281/zenodo.22076539
+- https://github.com/KokunoYumeto/mathematical-statistics-id/releases/tag/v2026.12.11.29
 
 `IMPORT_RECEIPT.json` mengikat setiap byte impor tanpa menyimpan jalur lokal.
 Salinan target kanonis tidak diubah. Build komponen menurunkan salinan

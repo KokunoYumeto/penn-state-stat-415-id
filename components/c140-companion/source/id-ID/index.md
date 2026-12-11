@@ -1,13 +1,13 @@
 ---
-{"id":"O006-C140-CMP-INDEX","type":"index","title":"Pendamping Orisinal Statistika Matematis","locale":"id-ID","license":"CC-BY-SA-4.0","provenance":"OpenAI Codex gpt-5.6-sol, Ultra","prerequisites":["B40","B90","B95","C10"],"objectives":["Menutup ketelitian teori, simulasi, regresi matriks, dan penguasaan C140"],"relations":[{"predicate":"supplements","target":"O006-PSU-000"},{"predicate":"uses-donor","target":"O006-016-00-0001"}],"status":"complete"}
+{"id":"O006-C140-CMP-INDEX","type":"index","title":"Pendamping Orisinal Statistika Matematis","locale":"id-ID","license":"CC0-1.0","provenance":"OpenAI Codex gpt-5.6-sol, Ultra","prerequisites":["B40","B90","B95","C10"],"objectives":["Menutup ketelitian teori, simulasi, regresi matriks, dan penguasaan C140"],"relations":[{"predicate":"supplements","target":"O006-PSU-000"},{"predicate":"uses-donor","target":"O006-016-00-0001"}],"status":"complete"}
 ---
 
 <a id="O006-C140-CMP-INDEX-SEC001"></a>
 # Pendamping Orisinal Statistika Matematis
 
 Komponen ini melengkapi alur utama Penn State STAT 415 serta sumber pelengkap
-*Random* tentang statistik cukup dan lengkap. Materinya orisinal, berlisensi
-CC BY-SA 4.0, dan tidak
+*Random* tentang statistik cukup dan lengkap. Materinya orisinal, dikerjakan oleh AI dan
+didedikasikan ke domain publik dengan CC0 1.0, dan tidak
 dinisbatkan kepada kedua sumber eksternal tersebut.
 Referensi eksternal `O006-PSU-000` dan `O006-016-00-0001` dipertahankan sebagai
 relasi eksternal dan dipetakan dalam katalog serta lapisan mesin komponen.

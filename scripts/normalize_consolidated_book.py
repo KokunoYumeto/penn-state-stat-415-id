@@ -315,8 +315,8 @@ OpenAI Codex gpt-5.6-sol, Ultra.</p>
 <a href="https://online.stat.psu.edu/stat415/">online.stat.psu.edu/stat415</a>.
 Repositori edisi:
 <a href="https://github.com/KokunoYumeto/penn-state-stat-415-id">penn-state-stat-415-id</a>.
-Konsep preservasi:
-<a href="https://doi.org/10.5281/zenodo.22077422">10.5281/zenodo.22077422</a>.</p>
+Rilis edisi:
+<a href="https://github.com/KokunoYumeto/penn-state-stat-415-id/releases">github.com/KokunoYumeto/penn-state-stat-415-id/releases</a>.</p>
 </section>
 """.strip()
 

@@ -25,8 +25,10 @@ Lengkap: seluruh 14 dokumen Penn State, halaman donor *Random*, dan pendamping o
 
 ## Isi
 
-- [Rilis kumulatif v2026.08.31.c140-companion-c5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.08.31.c140-companion-c5): PDF, EPUB, pembaca luring, serta paket sumber dan backend untuk kursus utama,
-  donor, dan pendamping C1–C5; rilis tahap sebelumnya tetap tersedia di [rilis GitHub](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases).
+- [Rilis v2026.12.11.c140-companion-c5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.12.11.c140-companion-c5): PDF, EPUB, dan pembaca luring untuk kursus utama, donor, dan
+  pendamping C5, dengan pernyataan lisensi yang dikoreksi; sumber dan backendnya ada pada commit rilis. Rilis kumulatif
+  [v2026.08.31.c140-companion-c5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.08.31.c140-companion-c5) (termasuk pendamping C1–C4) dan rilis tahap
+  sebelumnya tetap tersedia di [rilis GitHub](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases) sebagaimana diterbitkan.
 - `build/html-id/`: pembaca lokal (layani dengan peladen HTTP statis, misalnya `python -m http.server`).
 - `components/random-completeness/`: komponen donor *Random*; `components/c140-companion/`: pendamping orisinal.
 - `source/`, `backend/`, `authority/`, `00_control/`, `scripts/`: sumber semantik, backend modular (ID stabil), sumber
@@ -101,5 +103,7 @@ python -B scripts/publish_github_consolidated_readers_release.py --local-preflig
 ## Lisensi
 
 Konten Penn State dan adaptasi Bahasa Indonesianya tersedia menurut CC BY-NC 4.0 kecuali dinyatakan lain. Halaman donor
-*Random* mempertahankan kedua saksi lisensi resminya (CC BY 2.0 dan CC BY 1.0); pendamping orisinal CC BY-SA 4.0;
-MathJax Apache-2.0. Koleksi ini tidak berlisensi seragam; lihat [LICENSE.md](LICENSE.md).
+*Random* mempertahankan kedua saksi lisensi resminya (CC BY 2.0 dan CC BY 1.0); MathJax Apache-2.0. Materi kami
+sendiri (pendamping orisinal, skrip, backend, dan lapisan editorial) dikerjakan oleh AI; sejauh ada hak kami atasnya,
+termasuk atas terjemahan, hak itu didedikasikan ke domain publik dengan CC0 1.0, tanpa memberikan hak apa pun atas
+karya sumber. Koleksi ini tidak berlisensi seragam; lihat [LICENSE.md](LICENSE.md).

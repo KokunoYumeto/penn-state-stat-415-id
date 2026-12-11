@@ -3,10 +3,11 @@
 Komponen ini menutup celah rigor, simulasi, regresi matriks, dan pembelajaran
 mandiri yang sengaja tidak dinisbatkan kepada Penn State STAT 415 atau Kyle
 Siegrist. Seluruh prosa, soal, solusi, kode simulasi, dan lapisan editorial di
-sini adalah materi orisinal berlisensi CC BY-SA 4.0.
+sini adalah materi orisinal yang dikerjakan oleh AI; sejauh ada hak kami atasnya,
+hak itu didedikasikan ke domain publik dengan CC0 1.0.
 
-Status saat ini: pendamping C5 lengkap; rilis GitHub dan preservasi Zenodo C5
-sudah terbit serta terverifikasi secara anonim. Audit pascatranslasi,
+Status saat ini: pendamping C5 lengkap; rilis GitHub C5 sudah terbit serta
+terverifikasi secara anonim. Audit pascatranslasi,
 build kumulatif, QA statis, dan pemeriksaan ulang deterministik telah lulus
 tanpa browser atau akses jaringan. Pages C5 juga telah lulus CI, terdeploy,
 dan dibaca kembali secara anonim. C5 selesai pada seluruh tujuan publikasi dan
@@ -45,16 +46,15 @@ lengkap lokal dalam
 Build/QA dalam mode `--write` dan `--check-only` telah lulus. Checkpoint
 tersebut mencatat penyelesaian lokal; status publik terkini dirinci berikut.
 
-## Rilis C5 terverifikasi di GitHub, Zenodo, dan Pages
+## Rilis C5 terverifikasi di GitHub dan Pages
 
+[Rilis GitHub v2026.12.11.c140-companion-c5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.12.11.c140-companion-c5) memuat pembaca luring pendamping
+yang terkini, dengan pernyataan lisensi yang dikoreksi pada 11 Desember 2026; sumbernya ada pada commit rilis.
 [Rilis GitHub kumulatif C5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.08.31.c140-companion-c5)
-dan [preservasi Zenodo C5](https://doi.org/10.5281/zenodo.22208527) dalam
-[konsep preservasi](https://doi.org/10.5281/zenodo.22077422) masing-masing
-memuat 65 berkas / 134.904.267 byte. Seluruh 65 berkas pada kedua tujuan telah
-diunduh kembali secara anonim dan cocok jumlah byte serta SHA-256. Seluruh
-57 berkas warisan C4 dipertahankan byte-identik. Bukti tercatat dalam
-[receipt GitHub C5](../../00_control/GITHUB_RELEASE_RECEIPT_2026-08-31_C140_COMPANION_C5.json)
-dan [receipt Zenodo C5](../../00_control/ZENODO_PUBLIC_READBACK_2026-08-31_C140_COMPANION_C5.json).
+memuat 65 berkas / 134.904.267 byte sebagaimana diterbitkan pada 31 Agustus 2026.
+Seluruh 65 berkas telah diunduh kembali secara anonim dan cocok jumlah byte serta
+SHA-256. Seluruh 57 berkas warisan C4 dipertahankan byte-identik. Bukti tercatat dalam
+[receipt GitHub C5](../../00_control/GITHUB_RELEASE_RECEIPT_2026-08-31_C140_COMPANION_C5.json).
 
 Pages C5 terverifikasi pada run `33405870018`, deployment
 `903d54c0971d3c14ec8f6fa0961136b881a73b82`: 259 berkas / 35.170.536 byte,
@@ -69,10 +69,9 @@ dan [pembaca web pendamping](https://kokunoyumeto.github.io/penn-state-stat-415-
 keduanya terverifikasi untuk C5; tidak ada pekerjaan C5 yang masih tertunda.
 
 [Rilis GitHub kumulatif C4](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.08.29.c140-companion-c4)
-dan [preservasi Zenodo C4](https://doi.org/10.5281/zenodo.22164344) merupakan
-versi historis yang diwarisi C5. Paket C4 memuat 57 berkas / 93.850.993 byte dan
+merupakan versi historis yang diwarisi C5. Paket C4 memuat 57 berkas / 93.850.993 byte dan
 mempertahankan seluruh 49 berkas C3 secara byte-identik. Pada publikasi C4,
-seluruh 188 berkas Pages dan 57 berkas rilis GitHub/Zenodo telah dibaca kembali
+seluruh 188 berkas Pages dan 57 berkas rilis GitHub telah dibaca kembali
 secara anonim dan cocok byte demi byte serta SHA-256.
 
 ## Reproduksi lokal C5
@@ -86,8 +85,11 @@ python -B scripts/hydrate_cp02_coverage.py --check-only
 python -B components/c140-companion/scripts/build_companion.py --check-only --c5
 python -B components/c140-companion/scripts/qa_companion.py --check-only --c5
 python -B scripts/assemble_pages_collection.py --check-only
-python -B scripts/package_c140_companion_c5_release.py --check-only
 ```
+
+`scripts/package_c140_companion_c5_release.py` mengemas rilis 31 Agustus 2026
+dan memeriksa paket itu terhadap build pada waktu itu; sejak koreksi lisensi
+11 Desember 2026 build pendamping berbeda dari paket tersebut.
 
 Hidrasi memulihkan CSV cakupan CP02 yang tidak dilacak Git dari gzip lokal
 yang identitasnya dipatok. Perintah `--write` hanya membuat CSV bila belum ada;
@@ -101,8 +103,8 @@ klaim bahwa seluruh keluaran BLAS lintas platform byte-identik; toleransi
 numerik tidak menggantikan pemeriksaan hash data atau pembaca.
 
 Hak konten Penn State, donor *Random*, dan pendamping orisinal tetap terpisah.
-Materi orisinal pendamping memakai CC BY-SA 4.0; data CP01 memakai CC BY 4.0,
-sedangkan data CP02 memakai CC0-1.0. Rincian hak dan kredit tetap tercatat dalam
+Materi orisinal pendamping didedikasikan ke domain publik dengan CC0 1.0; data
+CP01 memakai CC BY 4.0, sedangkan data CP02 memakai CC0-1.0 sebagaimana dinyatakan Dryad. Rincian hak dan kredit tetap tercatat dalam
 [`LICENSE.md`](LICENSE.md).
 
-Provenans produksi: `OpenAI Codex gpt-5.6-sol, Ultra`.
+Provenans produksi: OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra).

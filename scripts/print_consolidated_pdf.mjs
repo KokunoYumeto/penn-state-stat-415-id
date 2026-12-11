@@ -77,7 +77,7 @@ try {
         <p><strong>Sumber:</strong> Departemen Statistika, The Pennsylvania State University</p>
         <p><strong>Terjemahan dan rekonstruksi:</strong> OpenAI Codex gpt-5.6-sol, Ultra</p>
         <p><strong>Edisi:</strong> 26 Agustus 2026</p>
-        <p><strong>Preservasi:</strong> 10.5281/zenodo.22077422</p>
+        <p><strong>Rilis:</strong> github.com/KokunoYumeto/penn-state-stat-415-id/releases</p>
       </div>`;
 
     const toc = document.createElement("nav");

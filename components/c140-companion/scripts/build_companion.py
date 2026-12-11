@@ -43,7 +43,7 @@ ENVIRONMENT_LOCK = ROOT / "environment.lock.json"
 ACTIVE_BOUNDARY = "c3"
 MATHJAX_SOURCE = REPO / "build" / "html-id" / "assets" / "MathJax"
 MATHJAX_LICENSE = REPO / "build" / "html-id" / "licenses" / "MathJax-3.1.2-LICENSE.txt"
-COMPANION_LICENSE = "CC-BY-SA-4.0"
+COMPANION_LICENSE = "CC0-1.0"
 RANDOM_DONOR_TARGET = (
     REPO
     / "components"
@@ -87,7 +87,7 @@ C5_SUPPORT_SOURCES = (
         ENVIRONMENT_LOCK,
         "source/environment.lock.json",
         "environment-lock",
-        "CC-BY-SA-4.0",
+        "CC0-1.0",
         "companion-original",
     ),
     (
@@ -95,7 +95,7 @@ C5_SUPPORT_SOURCES = (
         ROOT / "LICENSE.md",
         "source/rights/component-LICENSE.md",
         "component-rights-notice",
-        "CC-BY-SA-4.0",
+        "CC0-1.0",
         "mixed-component-rights-register",
     ),
     (
@@ -103,7 +103,7 @@ C5_SUPPORT_SOURCES = (
         REPO / "LICENSE.md",
         "source/rights/repository-LICENSE.md",
         "collection-rights-notice",
-        "CC-BY-SA-4.0",
+        "CC0-1.0",
         "mixed-component-collection",
     ),
     (
@@ -111,7 +111,7 @@ C5_SUPPORT_SOURCES = (
         REPO / "00_control" / "RIGHTS_AND_COMPONENTS.md",
         "source/rights/RIGHTS_AND_COMPONENTS.md",
         "collection-rights-register",
-        "CC-BY-SA-4.0",
+        "CC0-1.0",
         "mixed-component-collection",
     ),
 )
@@ -438,7 +438,7 @@ def parse_document(path: Path) -> Document:
     missing = REQUIRED_METADATA - set(metadata)
     if missing:
         raise RuntimeError(f"Missing metadata {sorted(missing)} in {rel(path)}")
-    if metadata["locale"] != "id-ID" or metadata["license"] != "CC-BY-SA-4.0":
+    if metadata["locale"] != "id-ID" or metadata["license"] != COMPANION_LICENSE:
         raise RuntimeError(f"Locale/license mismatch in {rel(path)}")
     if metadata["provenance"] != "OpenAI Codex gpt-5.6-sol, Ultra":
         raise RuntimeError(f"Provenance mismatch in {rel(path)}")
@@ -732,9 +732,9 @@ def page_template(document: Document, body_html: str, documents: list[Document])
 <div class="shell">
 <nav class="sidebar" aria-labelledby="companion-nav-title"><p class="nav-title" id="companion-nav-title">Isi pendamping</p><ol>{''.join(nav_items)}</ol></nav>
 <main id="main-content" tabindex="-1">
-<div class="metadata"><strong>{html.escape(str(metadata['id']))}</strong> · id-ID · CC BY-SA 4.0 · {html.escape(str(metadata['provenance']))}</div>
+<div class="metadata"><strong>{html.escape(str(metadata['id']))}</strong> · id-ID · CC0 1.0 · {html.escape(str(metadata['provenance']))}</div>
 {body_html}
-<footer class="license">Materi pendamping orisinal berlisensi CC BY-SA 4.0. Komponen Penn State dan Random tetap berada di bawah lisensinya masing-masing dan tidak direlisensikan oleh halaman ini.</footer>
+<footer class="license">Materi pendamping orisinal dikerjakan oleh AI; sejauh ada hak kami atasnya, hak itu didedikasikan ke domain publik dengan CC0 1.0. Komponen Penn State dan Random tetap berada di bawah lisensinya masing-masing dan tidak direlisensikan oleh halaman ini.</footer>
 </main>
 </div>
 </body>
@@ -763,7 +763,7 @@ def capstone_artifact_index(document: Document, assets: list[CapstoneAsset]) -> 
     rights_href = relative_href(document.output_rel, "assets/capstones/ASSET_RIGHTS.jsonl")
     items.append(
         '<li><a href="{}">ASSET_RIGHTS.jsonl</a> '
-        '<span class="asset-license">(metadata hak; CC-BY-SA-4.0)</span></li>'.format(
+        '<span class="asset-license">(metadata hak; CC0-1.0)</span></li>'.format(
             html.escape(rights_href, quote=True)
         )
     )
@@ -1620,7 +1620,7 @@ def build_payloads(documents: list[Document]) -> tuple[dict[str, bytes], dict[st
             "bytes": len(payload),
             "entity_id": asset_id,
             "entity_type": "simulation_asset",
-            "license": "CC-BY-SA-4.0",
+            "license": COMPANION_LICENSE,
             "locale": "id-ID",
             "output_path": output_rel,
             "sha256": sha256(payload),
@@ -1643,7 +1643,7 @@ def build_payloads(documents: list[Document]) -> tuple[dict[str, bytes], dict[st
             "bytes": len(payload),
             "entity_id": receipt_id,
             "entity_type": "simulation_receipt",
-            "license": "CC-BY-SA-4.0",
+            "license": COMPANION_LICENSE,
             "locale": "id-ID",
             "output_path": f"assets/simulations/receipts/{path.name}",
             "sha256": sha256(payload),

@@ -38,8 +38,10 @@ tersedia di `authority/runtime/MathJax-3.1.2/LICENSE.txt` dan pada build
 offline.
 
 Skrip impor/build/QA, halaman indeks komponen, pemberitahuan integrasi, dan
-metadata koleksi yang orisinal untuk repositori ini berada di bawah CC BY-SA
-4.0 sebagaimana dinyatakan oleh repositori induk. Rekaman backend yang mengikat
+metadata koleksi yang orisinal untuk repositori ini dikerjakan oleh AI; sejauh
+ada hak kami atasnya, termasuk atas terjemahan, hak itu didedikasikan ke domain
+publik dengan CC0 1.0, sebagaimana dinyatakan oleh repositori induk. Dedikasi
+itu tidak memberikan hak apa pun atas karya Kyle Siegrist. Rekaman backend yang mengikat
 teks atau struktur *Random* tetap mengikuti hak komponen sumber. Koleksi
 campuran ini tidak direlisensi secara seragam.
 

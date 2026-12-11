@@ -41,8 +41,9 @@ The exact Random completeness donor is now present at
 BY 2.0 statement and the conflicting Credits-page CC BY 1.0 link, attribution
 to Kyle Siegrist and *Random*, modification and non-endorsement notices, and a
 separate Apache-2.0 MathJax licence. It is not relabelled as Penn State
-content. The original rigor/simulation/regression/mastery companion is CC
-BY-SA 4.0 and is never presented as Penn State prose. The C140 collection
+content. The original rigor/simulation/regression/mastery companion was written
+by AI; any right of ours in it is dedicated to the public domain under CC0 1.0,
+and it is never presented as Penn State prose. The C140 collection
 preserves these component identities; it has no single uniform licence.
 
 ## Capstone datasets
@@ -52,13 +53,13 @@ Repository, DOI `10.24432/C5PK67`, under CC BY 4.0. The retained attribution is
 “Yeh, I. (1998). Concrete Compressive Strength [Dataset]. UCI Machine Learning
 Repository. https://doi.org/10.24432/C5PK67.” Raw bytes, archive members, and
 faithful data derivatives retain CC BY 4.0 and its attribution obligations;
-they are not relicensed as companion CC BY-SA. The frozen rights and byte
+the companion's CC0 dedication does not cover them. The frozen rights and byte
 evidence is `components/c140-companion/data/capstones/CP01/DATASET_PROVENANCE.json`.
 
 CP02 uses Dryad's *Supporting data for assessing impacts of satellite GPS
 transmitters on survival, nesting propensity, and nest success of greater
 sage-grouse*, DOI `10.5061/dryad.573n5tbf3`, version 3 / version ID `268230`,
-under CC0-1.0. Raw and faithful derivative data remain CC0 and are not
-relicensed as companion CC BY-SA. The frozen version, rights, and byte evidence
+under CC0-1.0. Raw and faithful derivative data remain CC0, as Dryad
+states. The frozen version, rights, and byte evidence
 is in `components/c140-companion/data/capstones/CP02/DATASET_PROVENANCE.json`
 and `components/c140-companion/data/capstones/CP02/RIGHTS_EVIDENCE.md`.

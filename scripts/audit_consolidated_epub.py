@@ -38,7 +38,7 @@ EXPECTED_TOC_LINKS = 19
 EXPECTED_LANDMARKS = 4
 EXPECTED_SPINE_ITEMS = 4
 EXPECTED_PROVENANCE = "OpenAI Codex gpt-5.6-sol, Ultra"
-EXPECTED_IDENTIFIER = "https://doi.org/10.5281/zenodo.22077422"
+EXPECTED_IDENTIFIER = "https://github.com/KokunoYumeto/penn-state-stat-415-id"
 FORBIDDEN_ENGLISH_ALTS = {
     "Coordinate graph of f(x) = 1/2x",
     "Number line showing 6 values less than 1.",

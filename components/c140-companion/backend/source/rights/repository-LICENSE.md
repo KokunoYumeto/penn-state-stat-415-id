@@ -29,7 +29,7 @@ BY 2.0, sedangkan `Credits.html` memberi pemberitahuan substantif yang sama
 tetapi menautkan CC BY 1.0. Edisi ini mempertahankan kedua saksi, atribusi
 kepada Kyle Siegrist dan *Random*, tautan sumber, pemberitahuan perubahan, dan
 non-pengesahan. Komponen itu tidak direlisensi sebagai konten Penn State atau
-sebagai satu karya CC BY-SA. Rincian ada di
+sebagai karya CC0. Rincian ada di
 `components/random-completeness/LICENSE_AND_ATTRIBUTION.md`.
 
 ## MathJax
@@ -46,7 +46,7 @@ Commons Attribution 4.0 International (CC BY 4.0)**. Atribusi yang dipertahankan
 adalah: Yeh, I. (1998). *Concrete Compressive Strength* [Dataset]. UCI Machine
 Learning Repository. https://doi.org/10.24432/C5PK67. Byte mentah, anggota
 arsip, dan turunan data yang setia mempertahankan lisensi serta kewajiban
-atribusi dataset ini; semuanya tidak dilisensikan ulang sebagai CC BY-SA.
+atribusi dataset ini; dedikasi CC0 atas materi kami tidak berlaku padanya.
 Berkas README asli juga meminta agar pemberitahuan hak cipta I-Cheng Yeh dan
 rujukan berikut dipertahankan: Yeh, I.-C. (1998), “Modeling of strength of
 high-performance concrete using artificial neural networks,” *Cement and
@@ -61,7 +61,7 @@ Dataset Dryad *Supporting data for assessing impacts of satellite GPS
 transmitters on survival, nesting propensity, and nest success of greater
 sage-grouse*, DOI `10.5061/dryad.573n5tbf3`, versi 3 / ID versi `268230`, tetap
 berada di bawah **Creative Commons Zero 1.0 Universal (CC0 1.0)**. Byte mentah
-dan turunannya tetap CC0 dan tidak dilisensikan ulang sebagai CC BY-SA. Bukti
+dan turunannya tetap CC0 sebagaimana dinyatakan pada rekaman Dryad. Bukti
 versi, hak, dan identitas byte berada di
 `components/c140-companion/data/capstones/CP02/DATASET_PROVENANCE.json` dan
 `components/c140-companion/data/capstones/CP02/RIGHTS_EVIDENCE.md`.
@@ -75,14 +75,29 @@ tidak dinyatakan sebagai turunan yang identik.
 
 ## Lapisan asli repositori
 
-Kecuali suatu berkas menyatakan lain, skrip build/QA, skema dan catatan backend
-lokal, dokumentasi alur kerja, CSS pembaca, serta materi editorial asli yang
-tidak menyalin konten Penn State tersedia di bawah **Creative Commons
-Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)**:
+Selain komponen yang disebut di atas, materi repositori ini (skrip build/QA,
+skema dan catatan backend lokal, dokumentasi alur kerja, CSS pembaca, materi
+editorial asli yang tidak menyalin konten Penn State, serta pendamping orisinal
+C140 di `components/c140-companion/`) dikerjakan oleh AI: OpenAI Codex
+(gpt-5.6-sol dengan reasoning effort ultra), atas instruksi pengguna. Materi itu
+tidak memiliki pengarang manusia dan, menurut pemahaman kami, tidak dilindungi
+hak cipta; sejauh ada hak kami atasnya, hak itu didedikasikan ke domain publik
+dengan **CC0 1.0 Universal**:
 
-https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/publicdomain/zero/1.0/
 
-Ketentuan ini tidak mengubah atau menggantikan CC BY-NC 4.0 pada konten Penn
+Hal yang sama berlaku untuk terjemahan dan rekonstruksi kami: sejauh ada hak
+kami atasnya, hak itu didedikasikan dengan CC0 1.0. Dedikasi itu tidak
+memberikan hak apa pun atas karya Penn State atau Kyle Siegrist; terjemahan,
+yang membawa karya mereka, tetap digunakan menurut lisensi sumbernya di atas.
+
+Dedikasi ini tidak mengubah atau menggantikan CC BY-NC 4.0 pada konten Penn
 State, kedua saksi CC BY pada donor *Random*, Apache-2.0 pada MathJax, CC BY
 4.0 pada dataset CP01, maupun CC0 1.0 pada dataset CP02. Gunakan setiap
 komponen sesuai lisensinya.
+
+Rilis, catatan kontrol, checkpoint, receipt, dan bukti dataset yang dibuat
+sebelum 11 Desember 2026 menyebut CC BY-SA 4.0 untuk lapisan ini dan untuk
+pendamping orisinal. Semuanya dipertahankan sebagaimana diterbitkan atau
+dicatat, dan ketentuan di atas yang berlaku. Rilis
+[`v2026.12.11.c140-companion-c5`](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.12.11.c140-companion-c5) memuat pernyataan yang dikoreksi.
