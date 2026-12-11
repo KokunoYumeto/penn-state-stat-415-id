@@ -26,7 +26,8 @@ Lengkap: seluruh 14 dokumen Penn State, halaman donor *Random*, dan pendamping o
 ## Isi
 
 - [Rilis v2026.12.11.c140-companion-c5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.12.11.c140-companion-c5): PDF, EPUB, dan pembaca luring untuk kursus utama, donor, dan
-  pendamping C5, dengan pernyataan lisensi yang dikoreksi; sumber dan backendnya ada pada commit rilis. Rilis kumulatif
+  pendamping C5, serta paket sumber, backend, data, dan hak pendamping C5, dengan pernyataan lisensi yang dikoreksi;
+  sumber kursus utama dan donor ada pada commit rilis. Rilis kumulatif
   [v2026.08.31.c140-companion-c5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.08.31.c140-companion-c5) (termasuk pendamping C1–C4) dan rilis tahap
   sebelumnya tetap tersedia di [rilis GitHub](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases) sebagaimana diterbitkan.
 - `build/html-id/`: pembaca lokal (layani dengan peladen HTTP statis, misalnya `python -m http.server`).

@@ -49,7 +49,8 @@ tersebut mencatat penyelesaian lokal; status publik terkini dirinci berikut.
 ## Rilis C5 terverifikasi di GitHub dan Pages
 
 [Rilis GitHub v2026.12.11.c140-companion-c5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.12.11.c140-companion-c5) memuat pembaca luring pendamping
-yang terkini, dengan pernyataan lisensi yang dikoreksi pada 11 Desember 2026; sumbernya ada pada commit rilis.
+serta paket sumber, backend, data, dan hak pendamping yang terkini, dengan pernyataan lisensi yang dikoreksi pada
+11 Desember 2026.
 [Rilis GitHub kumulatif C5](https://github.com/KokunoYumeto/penn-state-stat-415-id/releases/tag/v2026.08.31.c140-companion-c5)
 memuat 65 berkas / 134.904.267 byte sebagaimana diterbitkan pada 31 Agustus 2026.
 Seluruh 65 berkas telah diunduh kembali secara anonim dan cocok jumlah byte serta
